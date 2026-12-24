@@ -141,6 +141,21 @@ a:hover {
     font-size: 0.95rem;
 }
 
+.portfolio-back {
+    position: absolute;
+    top: 20px;
+    left: 5%;
+    display: inline-block;
+    color: #4DB8FF;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.portfolio-back:hover,
+.portfolio-back:focus-visible {
+    text-decoration: underline;
+}
+
 
 /* HERO SECTION */
 
@@ -463,7 +478,7 @@ h2 {
 }
 
 .tile-container.use-case-snapshots-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .use-case-snapshot-tile {
@@ -491,6 +506,10 @@ h2 {
     background: #4DB8FF;
 }
 
+.use-case-snapshot-tile--healthcare-learning::before {
+    background: #66D9A6;
+}
+
 .use-case-snapshot-tile--knowledge-management::before {
     background: #A78BFA;
 }
@@ -507,6 +526,10 @@ h2 {
     background: #E9A8D4;
 }
 
+.use-case-snapshot-tile--clinical-systems::before {
+    background: #FF8A65;
+}
+
 .use-case-snapshot-tile h3 {
     width: 100%;
     margin: 0;
@@ -515,6 +538,8 @@ h2 {
 
 .use-case-snapshot-tile--change-readiness,
 .use-case-snapshot-tile--digital-solutions,
+.use-case-snapshot-tile--clinical-systems,
+.use-case-snapshot-tile--healthcare-learning,
 .use-case-snapshot-tile--recertification,
 .use-case-snapshot-tile--workforce {
     flex-direction: column;
@@ -540,7 +565,7 @@ h2 {
     outline-offset: 3px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .tile-container.use-case-snapshots-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         width: 90%;
